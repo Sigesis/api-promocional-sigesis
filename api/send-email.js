@@ -193,7 +193,7 @@ export default async function handler(req, res) {
                 </p>
                 <p style="margin: 10px 0 0">
                   <a
-                    href="promocional.sigesis.com.br/politica-de-privacidade"
+                    href="https://promocional.sigesis.com.br/politica-de-privacidade"
                     target="_blank"
                     style="color: #fff; text-decoration: underline"
                     >Termos e privacidade</a
